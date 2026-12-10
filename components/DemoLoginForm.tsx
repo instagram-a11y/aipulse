@@ -37,8 +37,10 @@ export function DemoLoginForm() {
             ? nextPath
             : `/${locale}/demos`
         window.location.href = target
-      } else {
+      } else if (res.status === 401) {
         setError(t('error_invalid'))
+      } else {
+        setError(t('error_generic'))
       }
     } catch {
       setError(t('error_generic'))
