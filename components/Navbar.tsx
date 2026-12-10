@@ -24,6 +24,7 @@ export function Navbar() {
     { href: '/', label: t('home') },
     { href: '/about', label: t('about') },
     { href: '/services', label: t('services') },
+    { href: '/demos', label: t('demos') },
     { href: '/book', label: t('book') },
     { href: '/contact', label: t('contact') },
   ] as const

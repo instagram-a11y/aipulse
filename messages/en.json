@@ -6,7 +6,8 @@
     "book": "AI Audit",
     "contact": "Contact",
     "dashboard": "Dashboard",
-    "login": "Sign in",
+    "demos": "Live Demos",
+    "login": "Demo Portal",
     "cta": "Book a Call"
   },
   "hero": {
@@ -233,5 +234,34 @@
     "heading_part1": "Intelligent Automation,",
     "heading_part2": "Built for Scale.",
     "body": "From highly sophisticated conversational AI that qualifies leads, to deep CRM automation that coordinates your entire pipeline. We deploy infrastructure that performs."
+  },
+  "auth": {
+    "login_heading": "Client Demo Portal",
+    "login_sub": "Sign in with your demo credentials to explore live interactive prototypes of AIPulse custom enterprise systems.",
+    "username_label": "Demo Username or Email",
+    "username_placeholder": "demo@aipulse.ca",
+    "password_label": "Demo Password",
+    "password_placeholder": "Enter demo passcode",
+    "submit": "Enter Demo Suite",
+    "verifying": "Verifying...",
+    "error_invalid": "Invalid username or password. Please check your invitation details.",
+    "error_generic": "Unable to sign in right now. Please try again.",
+    "badge": "Private Showcase • Interactive Sandbox"
+  },
+  "demos": {
+    "hub_label": "AIPulse Live Showcase",
+    "hub_title": "Interactive Enterprise Systems",
+    "hub_sub": "Explore working, white-labeled prototypes of custom AI, retail, operations, and EdTech platforms engineered by AIPulse. All data inside these demos is synthetic.",
+    "sign_out": "Sign Out",
+    "back_to_hub": "All Demos",
+    "launch": "Launch Interactive Demo",
+    "sandbox_note": "AIPulse Live Sandbox — Synthetic Demo Data Only",
+    "categories": {
+      "all": "All Systems",
+      "ops": "Operations & Correspondence",
+      "ai": "AI & Messaging",
+      "commerce": "Luxury Retail & POS",
+      "edtech": "EdTech & Mobile"
+    }
   }
 }
