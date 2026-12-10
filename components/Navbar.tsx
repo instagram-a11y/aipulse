@@ -12,6 +12,8 @@ export function Navbar() {
   const locale = useLocale()
   const t = useTranslations('nav')
   const pathname = usePathname()
+  // Demo portal & login pages have dark backgrounds — use light nav text there even before scrolling
+  const onDark = scrolled || pathname === '/login' || pathname.startsWith('/demos')
   const router = useRouter()
 
   useEffect(() => {
@@ -43,7 +45,7 @@ export function Navbar() {
         {/* Logo */}
         <Link href="/" className="flex items-center gap-3">
           <PulseCrest size={36} animate={false} />
-          <Wordmark onDark={scrolled} size="sm" />
+          <Wordmark onDark={onDark} size="sm" />
         </Link>
 
         {/* Desktop links */}
@@ -72,7 +74,7 @@ export function Navbar() {
           {/* Sign in */}
           <Link
             href="/login"
-            className={`hidden sm:inline text-xs tracking-widest transition-colors ${scrolled ? 'text-slate hover:text-gold' : 'text-slate hover:text-deep-navy'}`}
+            className={`hidden sm:inline text-xs tracking-widest transition-colors ${onDark ? 'text-slate hover:text-gold' : 'text-slate hover:text-deep-navy'}`}
           >
             {t('login')}
           </Link>
@@ -80,7 +82,7 @@ export function Navbar() {
           {/* Language toggle */}
           <button
             onClick={toggleLocale}
-            className={`text-xs tracking-widest transition-colors border px-3 py-1.5 rounded-none ${scrolled ? 'text-slate hover:text-gold border-slate/30 hover:border-gold/50' : 'text-slate hover:text-deep-navy border-slate/30 hover:border-deep-navy/50'}`}
+            className={`text-xs tracking-widest transition-colors border px-3 py-1.5 rounded-none ${onDark ? 'text-slate hover:text-gold border-slate/30 hover:border-gold/50' : 'text-slate hover:text-deep-navy border-slate/30 hover:border-deep-navy/50'}`}
           >
             {locale === 'en' ? 'فا' : 'EN'}
           </button>
@@ -88,14 +90,14 @@ export function Navbar() {
           {/* CTA */}
           <Link
             href="/book"
-            className={`hidden lg:inline-flex items-center gap-2 border text-xs tracking-widest uppercase px-5 py-2.5 transition-all duration-300 ${scrolled ? 'border-gold text-white hover:bg-gold hover:text-deep-navy' : 'border-deep-navy text-deep-navy hover:bg-deep-navy hover:text-white'}`}
+            className={`hidden lg:inline-flex items-center gap-2 border text-xs tracking-widest uppercase px-5 py-2.5 transition-all duration-300 ${onDark ? 'border-gold text-white hover:bg-gold hover:text-deep-navy' : 'border-deep-navy text-deep-navy hover:bg-deep-navy hover:text-white'}`}
           >
             {t('cta')}
           </Link>
 
           {/* Hamburger */}
           <button
-            className={`lg:hidden ${scrolled ? 'text-white' : 'text-deep-navy'}`}
+            className={`lg:hidden ${onDark ? 'text-white' : 'text-deep-navy'}`}
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label="Menu"
           >

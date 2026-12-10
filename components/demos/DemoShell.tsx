@@ -61,7 +61,7 @@ export function DemoShell({ title, subtitle, stack, children }: DemoShellProps) 
                   <h1 className="font-display text-xl sm:text-2xl text-white font-light">
                     {title}
                   </h1>
-                  <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-gold/15 border border-gold/30 text-gold text-[10px] tracking-wider uppercase">
+                  <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-gold/15 border border-gold/30 text-gold text-[10px] normal-case">
                     <Sparkles className="w-3 h-3" aria-hidden="true" />
                     <Wordmark onDark size="sm" />
                   </span>
